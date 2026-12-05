@@ -1,4 +1,3 @@
-# 👋 Olá! Eu sou o k7io
 
 ### 💻 Desenvolvedor Back-end em formação
 
